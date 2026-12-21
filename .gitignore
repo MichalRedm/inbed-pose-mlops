@@ -28,6 +28,7 @@ checkpoints/
 *.ckpt
 *.pt
 *.pth
+*.onnx
 
 # MLflow & Optuna databases & logs
 mlruns/
